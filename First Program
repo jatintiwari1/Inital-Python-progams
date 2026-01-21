@@ -1,0 +1,27 @@
+#first Python Program
+print("Hello World")
+
+#addition of two numbers
+a = 13
+b = 234
+c = a + b
+print("The answer is = ",c)
+
+#Program to check whether a number is positive, negative or zero
+
+num = int(input("Enter a number: "))
+if num > 0:
+    print("The number is Positive")
+elif num < 0:
+    print("The number is Negative")
+else:
+    print("The number is Zero")
+# Program to convert total seconds into minutes and seconds
+
+total_seconds = int(input("Enter total seconds: "))
+
+minutes = total_seconds // 60
+seconds = total_seconds % 60
+
+print("Minutes:", minutes)
+print("Seconds:", seconds)
